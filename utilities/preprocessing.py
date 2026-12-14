@@ -3,6 +3,7 @@ Utility functions for preprocessing datasets and ensuring data quality.
 """
 
 import pyreadr
+import numpy as np
 
 def load_data(data_dir="data/"):
     """Parse .rda files and load into dataframes."""
