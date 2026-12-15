@@ -20,10 +20,7 @@ def filter_rare_taxa(mtx_df, min_prevalence=0.05):
     return filtered_mtx_df
 
 def rclr_normalize(filtered_mtx_df):
-    """Apply robust centered log-ration normalization to handle compositionality and uneven sequencing depths. 
-    Essentially calculating log of ratio of a taxon's count compared to sample's average taxon.
-    This allows comparison across samples with different sequencing depths since each taxon is viewed relative to its own sample's baseline rather than as raw counts.
-    """
+    """Apply robust centered log-ration normalization to handle compositionality and uneven sequencing depths."""
 
     mtx_df_filtered_copy = filtered_mtx_df.copy()
 
