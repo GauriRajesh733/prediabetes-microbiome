@@ -9,18 +9,18 @@ def load_data(data_dir="data/"):
     """Parse .rda files and load into dataframes."""
 
     # T2D16S_mtx.rda
-    parsed_mtx = pyreadr.read_r("../data/T2D16S_mtx.rda")
+    parsed_mtx = pyreadr.read_r("data/T2D16S_mtx.rda")
     mtx_df = parsed_mtx['T2D16S_mtx']
 
     # transpose so that file ids are rows and columns are Greengene ids (unique identifiers for 16S rRNA genes)
     mtx_df = mtx_df.T
 
     # T2D16S_mtx.rda
-    parsed_samp = pyreadr.read_r("../data/T2D16S_samp.rda")
+    parsed_samp = pyreadr.read_r("data/T2D16S_samp.rda")
     samp_df = parsed_samp['T2D16S_samp']
 
     # T2D16S_tax.rda
-    parsed_tax = pyreadr.read_r("../data/T2D16S_tax.rda")
+    parsed_tax = pyreadr.read_r("data/T2D16S_tax.rda")
     tax_df = parsed_tax['T2D16S_tax']
 
     return mtx_df, samp_df, tax_df
