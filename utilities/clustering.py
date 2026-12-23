@@ -4,7 +4,6 @@ Utility functions for dimensionality reduction and data clustering.
 import numpy as np
 from sklearn.cluster import KMeans
 from sklearn.metrics import silhouette_score
-import matplotlib.pyplot as plt
 
 def pca_via_svd(rclr_matrix):
     """Calculate PCA using SVD assuming data already mean centered."""
@@ -22,7 +21,6 @@ def project_data(rclr_matrix, V_T, n_components):
 
 def find_best_clusters(rclr_matrix, V_T, n_components_list, k_range, random_state=1):
     """Evaluate K-Means clustering across different PCA dimensions and cluster counts using silhouette scores to identify best combination."""
-    
     best_score = None
     best_n = None
     best_k = None

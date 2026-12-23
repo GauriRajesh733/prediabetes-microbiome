@@ -10,7 +10,7 @@ The goal of exploration.ipynb was to perform PCA analysis or dimensionality redu
 
 ## Dataset
 
-The NIH Human Microbiome Project was a longitudinal study conducted over 10 years in 2 phases (HMP1 and HMP2) that generated 42 terabytes of multi-omics data, with the goal of gaining a better understanding of the impact of the human microbiome on health outcomes (Parks, 2022). The goal of this project is to explore microbiome composition of prediabetic patients using 16S rRNA data from the Integrative Human Microbiome Project (iHMP).
+The NIH Human Microbiome Project was a longitudinal study conducted over 10 years in 2 phases (HMP1 and HMP2) that generated 42 terabytes of multi-omics data, with the goal of gaining a better understanding of the impact of the human microbiome on health outcomes (Parks, 2022). The goal of this project is to explore microbiome composition of prediabetic patients using 16S rRNA data from the Integrative Human Microbiome Project (iHMP). All R data files were downloaded from [HMP2Data GitHub Repository](https://github.com/dozmorovlab/HMP2Data/tree/master).
 
 | File              | Description                                 |
 | ----------------- | ------------------------------------------- |

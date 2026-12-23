@@ -1,13 +1,11 @@
 """
 Utility functions for preprocessing datasets and ensuring data quality.
 """
-
 import pyreadr
 import numpy as np
 
 def load_data(data_dir="data/"):
     """Parse .rda files and load into dataframes."""
-
     # T2D16S_mtx.rda
     parsed_mtx = pyreadr.read_r("data/T2D16S_mtx.rda")
     mtx_df = parsed_mtx['T2D16S_mtx']
@@ -27,7 +25,6 @@ def load_data(data_dir="data/"):
 
 def format_taxonomy(tax_df):
     """Remove brackets and format null fields with Unclassified label."""
-
     # update NaN or null values in tax_df with Unclassified XG
     # where X is lowest known rank for microbe and G is the Greengene id 
     tax_df_formatted = tax_df.copy()

@@ -6,7 +6,6 @@ import pandas as pd
 
 def filter_rare_taxa(mtx_df, min_prevalence=0.05):
     """Remove taxa present in less than given minimum prevalance fraction of samples."""
-
     mtx_df_filterd = mtx_df.copy()
 
     # filter out rare taxa to reduce dimensionality and remove noise
@@ -21,7 +20,6 @@ def filter_rare_taxa(mtx_df, min_prevalence=0.05):
 
 def rclr_normalize(filtered_mtx_df):
     """Apply robust centered log-ratio normalization to handle compositionality and uneven sequencing depths."""
-
     mtx_df_filtered_copy = filtered_mtx_df.copy()
 
     # geometric mean is product of elements raised to power of 1/n
