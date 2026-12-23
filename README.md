@@ -65,6 +65,26 @@ The NIH Human Microbiome Project was a longitudinal study conducted over 10 year
 
 - Clone the repo
 - Install Python 3.10+
-- Create virtual environment: `python -m venv .venv`
+- Create virtual environment
 - Install dependencies: `python -m pip install -r requirements.txt`
 - Run `eda.ipynb` and then `exploration.ipynb`
+
+## References and Methods
+The following papers informed the background research methodological choices in this pipeline.
+
+
+Durazzi, F., Sala, C., Castellani, G., Manfreda, G., Remondini, D., & De Cesare, A. (2021). Comparison between 16S rRNA and shotgun sequencing data for the taxonomic characterization of the gut microbiota. Scientific reports, 11(1), 3030.
+<br></br>
+Krutkin, D. D., & Kelley, S. T. (2026). Co-occurrence network multicollinearity artefacts using centered log-ratio transformation. bioRxiv, 2026-10.
+<br></br>
+Kumar, B., Lorusso, E., Fosso, B., & Pesole, G. (2024). A comprehensive overview of microbiome data in the light of machine learning applications: categorization, accessibility, and future directions. Frontiers in microbiology, 15, 1343572.
+<br></br>
+Li, P., Luo, H., Ji, B., & Nielsen, J. (2022). Machine learning for data integration in human gut microbiome. Microbial Cell Factories, 21(1), 241.
+<br></br>
+Martino, C., Morton, J. T., Marotz, C. A., Thompson, L. R., Tripathi, A., Knight, R., & Zengler, K. (2019). A novel sparse compositional technique reveals microbial perturbations. MSystems, 4(1), 10-1128.
+<br></br>
+Parks, D. (2022). The Integrative Human Microbiome Project. Microbiomes: Health and the Environment.
+<br></br>
+Regueira‐Iglesias, A., Balsa‐Castro, C., Blanco‐Pintos, T., & Tomas, I. (2023). Critical review of 16S rRNA gene sequencing workflow in microbiome studies: From primer selection to advanced data analysis. Molecular oral microbiology, 38(5), 347-399.
+<br></br>
+Swift, D., Cresswell, K., Johnson, R., Stilianoudakis, S., & Wei, X. (2023). A review of normalization and differential abundance methods for microbiome counts data. Wiley Interdisciplinary Reviews: Computational Statistics, 15(1), e1586.
