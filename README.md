@@ -1,8 +1,8 @@
-# Prediabetes 16s rRNA Microbiome Analysis Pipeline
+# Prediabetes 16S rRNA Microbiome Analysis Pipeline
 
 ## Overview
 
-The purpose of this pipeline is to perform unsupervised analysis of 16s rRNA microbiome data to explore prediabetic patient subtypes, differentially abundant taxa, and confounding variables.
+The purpose of this pipeline is to perform unsupervised analysis of 16S rRNA microbiome data to explore prediabetic patient subtypes, differentially abundant taxa, and confounding variables.
 
 The goal of eda.ipynb was to perform a preliminary analysis of the iHMP datasets to determine appropriate preprocessing and normalization steps as well as confounding variables to account for in later analysis.
 
